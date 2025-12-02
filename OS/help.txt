@@ -1,0 +1,27 @@
+✅ How to Run a Shell Script (.sh) in Terminal
+1. Create the script
+nano script.sh
+
+
+(or use any editor)
+
+2. Make it executable
+chmod +x script.sh
+
+3. Run the script
+./script.sh
+
+
+OR
+
+bash script.sh
+
+✅ How to Run a C Program (.c) in Terminal
+1. Create the C program
+nano program.c
+
+2. Compile using GCC
+gcc program.c -o program
+
+3. Run the executable
+./program
